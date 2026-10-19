@@ -1,0 +1,427 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-IkerDíazDePablo" at "2026-10-18T12:34:10.3702879Z"
+Built from '6000.6/staging' branch; Version is '6000.6.2f1 (770e33f6875c) revision 7802419'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Education' Language: 'es' Physical Memory: 16011 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-18T12:34:10Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22004, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              36c9f24794e844ceaa5fd90fe1775c96
+  Correlation Id:          773ee3a0e7f67dd46ab1e99181b66843
+  External correlation Id: 5638817277839861172
+  Machine Id:              iTnIYJJM7MZdVYYBX41WI2oh2oE=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-IkerDíazDePablo" (connect: 0.00s, validation: 0.01s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-IkerDíazDePablo-notifications" at "2026-10-18T12:34:10.4435245Z"
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW3
+-projectPath
+C:/Users/IkerDíazDePablo/Practica1
+-logFile
+Logs/AssetImportWorkerHW3.log
+-srvPort
+59692
+-parentPid
+18500
+-analyticsCloudUserId
+6872893522779
+-analyticsLocalProjectId
+499405f76dc905947ad6e1c573adac12
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+3365c998bf8b5af929764621a31750c5d0fc61f1
+-cbmMachineId
+iTnIYJJM7MZdVYYBX41WI2oh2oE=
+-licensingIpc
+LicenseClient-IkerDíazDePablo
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/IkerDíazDePablo/Practica1
+C:/Users/IkerDíazDePablo/Practica1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [18452]  Target information:
+
+Player connection [18452]  * "[IP] 192.168.1.131 [Port] 0 [Flags] 2 [Guid] 1699351930 [EditorId] 1699351930 [Version] 1048832 [Id] WindowsEditor(7,MASTER-28623328) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18452] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18452] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: b69ad4e35dfc8d0b8dce2578b833c50a
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 5.67 ms, found 5 plugins.
+Initialize engine version: 6000.6.2f1 (770e33f6875c)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/IkerDíazDePablo/Practica1/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:          NVIDIA
+    VRAM:            7957 MB
+    App VRAM Budget: 7189 MB
+    Driver:          32.0.15.6607
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56852
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001879 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.733 seconds
+Domain Reload Profiling: 1618ms
+	BeginReloadAssembly (208ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (101ms)
+	LoadAllAssembliesAndSetupDomain (541ms)
+		LoadAssemblies (205ms)
+		TypeCache.Refresh (361ms)
+			TypeCache.ScanAssembly (340ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (734ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (163ms)
+			ProcessInitializeOnLoadAttributes (155ms)
+			ProcessInitializeOnLoadMethodAttributes (251ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872893522779-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.340 seconds
+Domain Reload Profiling: 2873ms
+	BeginReloadAssembly (342ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (1054ms)
+		LoadAssemblies (547ms)
+		TypeCache.Refresh (286ms)
+			TypeCache.ScanAssembly (263ms)
+		AnalyzeDomain (141ms)
+			BuildScriptInfoCaches (131ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1342ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (175ms)
+			ProcessInitializeOnLoadAttributes (512ms)
+			ProcessInitializeOnLoadMethodAttributes (336ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7600 unused Assets / (7.6 MB). Loaded Objects now: 8587.
+Memory consumption went from 370.6 MB to 363.0 MB.
+Total: 12.908700 ms (FindLiveObjects: 1.112300 ms CreateObjectMapping: 0.575200 ms MarkObjects: 8.239700 ms  DeleteObjects: 2.480900 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.50 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8587.
+Memory consumption went from 362.7 MB to 359.6 MB.
+Total: 25.135700 ms (FindLiveObjects: 1.760600 ms CreateObjectMapping: 0.380500 ms MarkObjects: 19.883600 ms  DeleteObjects: 1.949200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:41:25.9946573Z
+  Time since last request: 1004.66082519999998 seconds.
+  importAddress: GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/room game (20261018024052).png - Importer: PreviewImporter
+Importing 'GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/room game (20261018024052).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9208425f7668d7d4e9e36d771e135fe1' -> (Import Result ID: '40f37d76d16ee1c99b895af0f40db202') in 0.303 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee81a24739412bccf9a3886c1f96b7a9 DependenciesID=bc44b37cf84b5d222217115533d98699 StaticDependenciesID=befd95482d08b8a3b06be7a91bf0f9b5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.59 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8595.
+Memory consumption went from 364.9 MB to 361.9 MB.
+Total: 25.409500 ms (FindLiveObjects: 1.623000 ms CreateObjectMapping: 0.621100 ms MarkObjects: 20.958900 ms  DeleteObjects: 1.244300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 7.78 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8595.
+Memory consumption went from 368.1 MB to 364.9 MB.
+Total: 24.657800 ms (FindLiveObjects: 1.237800 ms CreateObjectMapping: 0.390900 ms MarkObjects: 21.324100 ms  DeleteObjects: 0.812000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.33 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8595.
+Memory consumption went from 371.2 MB to 368.2 MB.
+Total: 12.216800 ms (FindLiveObjects: 0.792400 ms CreateObjectMapping: 0.202000 ms MarkObjects: 10.267800 ms  DeleteObjects: 0.490100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.7703872Z
+  Time since last request: 489.43534099999999 seconds.
+  importAddress: GUID: db750325989564987a34393247d883b4 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/SquareWithBorder.png - Importer: PreviewImporter
+Importing 'GUID: db750325989564987a34393247d883b4 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/SquareWithBorder.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: db750325989564987a34393247d883b4' -> (Import Result ID: 'd2d212c3729aa256ce0582f85744372f') in 0.093 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47e119a232fd81c954407536e109cde4 DependenciesID=bc2e0232be46d0ebe962f35353208c5b StaticDependenciesID=81ecd4d38b717986985d470c0115e575 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.8948194Z
+  Time since last request: 0.0014573 seconds.
+  importAddress: GUID: 9417efc47083f4a1598c1966a6345cdb - Path: Packages/com.unity.2d.spriteshape/Editor/Handles/ss_leftrange.png - Importer: PreviewImporter
+Importing 'GUID: 9417efc47083f4a1598c1966a6345cdb - Path: Packages/com.unity.2d.spriteshape/Editor/Handles/ss_leftrange.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9417efc47083f4a1598c1966a6345cdb' -> (Import Result ID: '955ef5084a69342a855a8d20e6e176e2') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73e94cffb3f3867d820d94f3b7dd9c89 DependenciesID=0c20725aa89715f458a17452a1dd8092 StaticDependenciesID=b2edb7679d1e60843e3d83a293790e03 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.9526861Z
+  Time since last request: 0.0013003 seconds.
+  importAddress: GUID: 8bdd64764208642f9adc3509ebbe41a3 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentBrokenPro.png - Importer: PreviewImporter
+Importing 'GUID: 8bdd64764208642f9adc3509ebbe41a3 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentBrokenPro.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8bdd64764208642f9adc3509ebbe41a3' -> (Import Result ID: 'ec7c05eb4a13f4e126844b2a71f493e4') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=255dba8ff939dbe064c712549952af0f DependenciesID=6dbe364504f05f3a7ab253029e1533a2 StaticDependenciesID=1e73696622e79ad9db7981ec637300bd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.9904998Z
+  Time since last request: 0.0015543 seconds.
+  importAddress: GUID: 9ea72647c24be493ba6f15a9cd2a24ae - Path: Packages/com.unity.2d.spriteshape/Editor/Handles/ss_playhead.png - Importer: PreviewImporter
+Importing 'GUID: 9ea72647c24be493ba6f15a9cd2a24ae - Path: Packages/com.unity.2d.spriteshape/Editor/Handles/ss_playhead.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9ea72647c24be493ba6f15a9cd2a24ae' -> (Import Result ID: '36806621650c182c4597a06765f7a3dd') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7e87f2d0cc23639a9cfcc4c1ec21ba3 DependenciesID=d881503d5e336e54d0cbba165be2624a StaticDependenciesID=5188c40fefd714f5dc7711a150eaeaea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:36.70013Z
+  Time since last request: 0.6784724 seconds.
+  importAddress: GUID: 70769958773904c02bc91efe3db06047 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentLinear.png - Importer: PreviewImporter
+Importing 'GUID: 70769958773904c02bc91efe3db06047 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentLinear.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70769958773904c02bc91efe3db06047' -> (Import Result ID: '4de55fd0840558f22ce7d1886ea13634') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd1c5379fd3a3ac26ac9c23874b5e0e1 DependenciesID=34b4b59c3ad8c79a8c005d659b31bd0b StaticDependenciesID=a500ba1c2861619706c9c67eed750fde 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.4446176Z
+  Time since last request: 0.6968791 seconds.
+  importAddress: GUID: ce315ea6e6e86a740b10e02dda0d0e9c - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.ActiveTargetLayers@4x.png - Importer: PreviewImporter
+Importing 'GUID: ce315ea6e6e86a740b10e02dda0d0e9c - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.ActiveTargetLayers@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ce315ea6e6e86a740b10e02dda0d0e9c' -> (Import Result ID: 'c298dddde2744c98cdef22cefd01fe45') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03ee45dc34e23b7d55de371990699182 DependenciesID=45809ef6f065c2118ce21850dbf24a5d StaticDependenciesID=2d4c5bec9613ac724027fec760ff0e8c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.4888512Z
+  Time since last request: 0.0013873 seconds.
+  importAddress: GUID: 7befde712044bf34d8d765aba01a52c9 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushPicks@2x.png - Importer: PreviewImporter
+Importing 'GUID: 7befde712044bf34d8d765aba01a52c9 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushPicks@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7befde712044bf34d8d765aba01a52c9' -> (Import Result ID: '214fd6126babf36546c50e14d2cfd380') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e277530b33c4db7481a568ed87c1b0bc DependenciesID=63dd8c219c0e1e1358c385f433aeb821 StaticDependenciesID=69c984b8ce76839d6e8fad0af3c18c2e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.9445916Z
+  Time since last request: 0.4210606 seconds.
+  importAddress: GUID: 7a17912541de348408b722a40b972ea3 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushSettings.png - Importer: PreviewImporter
+Importing 'GUID: 7a17912541de348408b722a40b972ea3 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushSettings.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7a17912541de348408b722a40b972ea3' -> (Import Result ID: 'a3d58d9f5f7f891d16f7e71447848d4a') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fc9fb17f247845f45c7e88b811642c7b DependenciesID=3b85df3ab363520c9436cbf2d8271338 StaticDependenciesID=4a2682e232ec8b691f69a45735d4df03 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.2059006Z
+  Time since last request: 0.2127287 seconds.
+  importAddress: GUID: ff827e3a021bd1b4493ddbcd90ed460f - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushSettings@4x.png - Importer: PreviewImporter
+Importing 'GUID: ff827e3a021bd1b4493ddbcd90ed460f - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushSettings@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ff827e3a021bd1b4493ddbcd90ed460f' -> (Import Result ID: 'a49d3b46d08ac116e3af9592c8e49b2c') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1dc47fdf4b6679e562b965547605dd1 DependenciesID=c1615ba3e5434dc75cd57c04ef02e50c StaticDependenciesID=ee7333fee982bd14418a9278d5bd8847 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.3108206Z
+  Time since last request: 0.067133 seconds.
+  importAddress: GUID: 579a0b120b7d2401b87c032fa708f3db - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.CustomBrush.png - Importer: PreviewImporter
+Importing 'GUID: 579a0b120b7d2401b87c032fa708f3db - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.CustomBrush.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 579a0b120b7d2401b87c032fa708f3db' -> (Import Result ID: '794a3d78fbbc0f00726e2e17f7a39cca') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=24f183e180fbe2610efb047166d5e207 DependenciesID=090708803abd6ba420392cb0450d7e04 StaticDependenciesID=be15074236c2cc910ef049368937ae55 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.350702Z
+  Time since last request: 0.0018559 seconds.
+  importAddress: GUID: 53439e5dcebe4d74e8358cf7104c4666 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.DefaultBrush.png - Importer: PreviewImporter
+Importing 'GUID: 53439e5dcebe4d74e8358cf7104c4666 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.DefaultBrush.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 53439e5dcebe4d74e8358cf7104c4666' -> (Import Result ID: 'c357297e3f01b54f792494da207c4c76') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99cbef5a00b013332138d8218faee1e7 DependenciesID=e51c35928a63fc76950b3572bfb71701 StaticDependenciesID=b8e594e460fe61cfdddcd331f98ea3b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.7093282Z
+  Time since last request: 0.3034596 seconds.
+  importAddress: GUID: 4858e04232af5e340922812cd3697086 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.EditPalette.png - Importer: PreviewImporter
+Importing 'GUID: 4858e04232af5e340922812cd3697086 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.EditPalette.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4858e04232af5e340922812cd3697086' -> (Import Result ID: 'ae963848f0bf9d2cb27264533ebeb3a6') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9dd8225865fede8741bd254bd65f6485 DependenciesID=b0d0b416cc34d5844ff502ddb74f782d StaticDependenciesID=e905b99a185d4d5b3cee2cefd12acc37 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.7621511Z
+  Time since last request: 0.003735 seconds.
+  importAddress: GUID: 13c8bd32c985e204eafd19f6360119db - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.EditPalette@2x.png - Importer: PreviewImporter
+Importing 'GUID: 13c8bd32c985e204eafd19f6360119db - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.EditPalette@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 13c8bd32c985e204eafd19f6360119db' -> (Import Result ID: '5f24aeb2bc7aeed90797d302b0766b4e') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=271037f091e45793227ebe5af5df3d81 DependenciesID=96d10f073b6f0ae574a428ecff55180f StaticDependenciesID=e3ad2a90c2505ad9a05abd169eb812f1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.8164214Z
+  Time since last request: 0.0064444 seconds.
+  importAddress: GUID: 929e44994130ee644ac47965b289aec4 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusGrid@2x.png - Importer: PreviewImporter
+Importing 'GUID: 929e44994130ee644ac47965b289aec4 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusGrid@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 929e44994130ee644ac47965b289aec4' -> (Import Result ID: '56ac29eec7140ea45aa87e63479318c7') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4e6289f1e9a9a18b90b92dc1bc32557 DependenciesID=be6577e7f1fd1f9e627614caa01823d8 StaticDependenciesID=bcdd1ea036f04c7489e32fa128b252b1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.8720402Z
+  Time since last request: 0.0027236 seconds.
+  importAddress: GUID: a1bd3db90f5f7314e822ba2e38f901c6 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusGrid@4x.png - Importer: PreviewImporter
+Importing 'GUID: a1bd3db90f5f7314e822ba2e38f901c6 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusGrid@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a1bd3db90f5f7314e822ba2e38f901c6' -> (Import Result ID: 'c4bd7952e183d36abb03e791f5cc8997') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0adc2f880eab73d1dd1984b5d2df0c8 DependenciesID=104f7651b0c1a277bcbc288b60aa115e StaticDependenciesID=f8ff01219bf4642c694a8d299428a3f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.9205718Z
+  Time since last request: 0.0017231 seconds.
+  importAddress: GUID: f8e27d22a910edd4e9b6791a887aa9e1 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusNone@2x.png - Importer: PreviewImporter
+Importing 'GUID: f8e27d22a910edd4e9b6791a887aa9e1 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusNone@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f8e27d22a910edd4e9b6791a887aa9e1' -> (Import Result ID: '0f894393c5db5af1b074317de26b1150') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52dcd4dbb5af26722f769dc5b801a073 DependenciesID=b747e9ca82005f8499edb69ae818e848 StaticDependenciesID=be13513d586766dd5f0feb9a77550170 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

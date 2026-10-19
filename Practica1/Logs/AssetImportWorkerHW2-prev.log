@@ -1,0 +1,948 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.2f1 (770e33f6875c) revision 7802419'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-IkerDíazDePablo" at "2026-10-18T12:34:10.1865605Z"
+OS: 'Windows 11  (10.0.26200) Education' Language: 'es' Physical Memory: 16011 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-18T12:34:10Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22004, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              acf7c76d727d460da2d4f7f44e2a038d
+  Correlation Id:          773ee3a0e7f67dd46ab1e99181b66843
+  External correlation Id: 6594269730827834522
+  Machine Id:              iTnIYJJM7MZdVYYBX41WI2oh2oE=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-IkerDíazDePablo" (connect: 0.00s, validation: 0.01s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-IkerDíazDePablo-notifications" at "2026-10-18T12:34:10.2463897Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW2
+-projectPath
+C:/Users/IkerDíazDePablo/Practica1
+-logFile
+Logs/AssetImportWorkerHW2.log
+-srvPort
+59692
+-parentPid
+18500
+-analyticsCloudUserId
+6872893522779
+-analyticsLocalProjectId
+499405f76dc905947ad6e1c573adac12
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+3365c998bf8b5af929764621a31750c5d0fc61f1
+-cbmMachineId
+iTnIYJJM7MZdVYYBX41WI2oh2oE=
+-licensingIpc
+LicenseClient-IkerDíazDePablo
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/IkerDíazDePablo/Practica1
+C:/Users/IkerDíazDePablo/Practica1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [10128]  Target information:
+
+Player connection [10128]  * "[IP] 192.168.1.131 [Port] 0 [Flags] 2 [Guid] 1287291245 [EditorId] 1287291245 [Version] 1048832 [Id] WindowsEditor(7,MASTER-28623328) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10128] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10128] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: b69ad4e35dfc8d0b8dce2578b833c50a
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 7.42 ms, found 5 plugins.
+Initialize engine version: 6000.6.2f1 (770e33f6875c)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/IkerDíazDePablo/Practica1/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:          NVIDIA
+    VRAM:            7957 MB
+    App VRAM Budget: 7189 MB
+    Driver:          32.0.15.6607
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56684
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002385 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.743 seconds
+Domain Reload Profiling: 1636ms
+	BeginReloadAssembly (210ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (102ms)
+	LoadAllAssembliesAndSetupDomain (542ms)
+		LoadAssemblies (206ms)
+		TypeCache.Refresh (368ms)
+			TypeCache.ScanAssembly (348ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (745ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (170ms)
+			ProcessInitializeOnLoadAttributes (156ms)
+			ProcessInitializeOnLoadMethodAttributes (249ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872893522779-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.91 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.378 seconds
+Domain Reload Profiling: 2903ms
+	BeginReloadAssembly (325ms)
+		DisableScriptedObjects (12ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (1072ms)
+		LoadAssemblies (545ms)
+		TypeCache.Refresh (311ms)
+			TypeCache.ScanAssembly (289ms)
+		AnalyzeDomain (132ms)
+			BuildScriptInfoCaches (122ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1380ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (172ms)
+			ProcessInitializeOnLoadAttributes (512ms)
+			ProcessInitializeOnLoadMethodAttributes (364ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 2.54 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7600 unused Assets / (7.5 MB). Loaded Objects now: 8587.
+Memory consumption went from 370.6 MB to 363.2 MB.
+Total: 14.061200 ms (FindLiveObjects: 1.126800 ms CreateObjectMapping: 0.689300 ms MarkObjects: 8.785100 ms  DeleteObjects: 3.022800 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:19.6132072Z
+  Time since last request: 578.27937529999997 seconds.
+  importAddress: GUID: 045bc6e23271c3f4394eac3af86f8d40 - Path: Assets/sprites/screens/kitchen/decoracion.png - Importer: PreviewImporter
+Importing 'GUID: 045bc6e23271c3f4394eac3af86f8d40 - Path: Assets/sprites/screens/kitchen/decoracion.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 045bc6e23271c3f4394eac3af86f8d40' -> (Import Result ID: '0f27b4c9d5c9445d0bd0471898455fc7') in 0.176 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff4c47b7f7de23ec288b6f5adc28c97f DependenciesID=0cf9617f77477ac5a643da71ef2ce711 StaticDependenciesID=8e67a5117248b91348a57031f8b7543f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:20.5636322Z
+  Time since last request: 0.7403238 seconds.
+  importAddress: GUID: 045bc6e23271c3f4394eac3af86f8d40 - Path: Assets/sprites/screens/kitchen/decoracion.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 045bc6e23271c3f4394eac3af86f8d40 - Path: Assets/sprites/screens/kitchen/decoracion.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 045bc6e23271c3f4394eac3af86f8d40' -> (Import Result ID: '49f29530940390a7846f66f2f07a03bf') in 0.204 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35df209087073b7872d0fe0625f6d914 DependenciesID=fb80229f7c5c00d3b482fe6e40fe218e StaticDependenciesID=0037d6c7946ad291123d5eab98dc338e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:27.317581Z
+  Time since last request: 6.5166922 seconds.
+  importAddress: GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: PreviewImporter
+Importing 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be' -> (Import Result ID: '20da3b88e2e81aee38f333153681fb10') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e3661dde55f3ceab386917f32f631f1 DependenciesID=64032751e32ffa0f9f69e2781bdc2132 StaticDependenciesID=17d53f8a77fc675627cb8b2be0c6e9ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:28.2243199Z
+  Time since last request: 0.8540322 seconds.
+  importAddress: GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be' -> (Import Result ID: '368a11a79e77c3d915267c6d72e5b6c2') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d45e87d9b1fcf8a0d48a1638db90df8e DependenciesID=44066721964d784b5da489abe29e6b25 StaticDependenciesID=ff1e9601d9d035eefa02e03a6e37150a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:34.2144865Z
+  Time since last request: 5.9311484 seconds.
+  importAddress: GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: PreviewImporter
+Importing 'GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f9676b831df7c5d498ca73c6876a0ec5' -> (Import Result ID: '19192dbee52c9c6685e097f28ed2f8f1') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=916b4a0d2555b88db7ab6c40752ea0a2 DependenciesID=326bb590fb65fa01ba7e54ec1c055fd4 StaticDependenciesID=0d55fa77f78abdbb8f0730b02e0e20f0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:35.1477867Z
+  Time since last request: 0.8698775 seconds.
+  importAddress: GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f9676b831df7c5d498ca73c6876a0ec5' -> (Import Result ID: '4c5b2085d5f7896237e7adfbf95fc6cf') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82031c36605626be9a4ef843a74621a4 DependenciesID=cfe81275b85eda128b0dadeee5114afa StaticDependenciesID=fa6a37add90821a171e7913ec8bd9a79 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:39.374078Z
+  Time since last request: 4.1774215 seconds.
+  importAddress: GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: PreviewImporter
+Importing 'GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ec36e981c3b6b8143926d12bffb0864a' -> (Import Result ID: '58aca4f046f6588b7be3789acc780a63') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=076a5d71f48524d217dbde4f62939116 DependenciesID=35c05f85b12bbe938fe7afe25b994d99 StaticDependenciesID=9e0e7345f7a8ce024b66ee6bca6bd7fc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:40.3142371Z
+  Time since last request: 0.8812289 seconds.
+  importAddress: GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec36e981c3b6b8143926d12bffb0864a' -> (Import Result ID: 'f6777e8a6b6cd589f9e6291359035068') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4fea7332d10c7dad1273a2f7807a59f DependenciesID=d21a39b81818788913fc0a6893930ecd StaticDependenciesID=c59dafdff2fa07401ff09c010356e914 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:44.5542301Z
+  Time since last request: 4.1842557 seconds.
+  importAddress: GUID: 2911f95c8a5f2b54fabfec4f85d50d6c - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter
+Importing 'GUID: 2911f95c8a5f2b54fabfec4f85d50d6c - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2911f95c8a5f2b54fabfec4f85d50d6c' -> (Import Result ID: '99d8cac5a4e8838f6d91bee030d45f93') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51f69880bd67dd222a00b2ccdd96a6ee DependenciesID=de78cff852ce18c4eb4c9d68b5528351 StaticDependenciesID=5449d31a44c99538146cf8569d38ac1d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:34:45.480325Z
+  Time since last request: 0.8673819 seconds.
+  importAddress: GUID: 2911f95c8a5f2b54fabfec4f85d50d6c - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2911f95c8a5f2b54fabfec4f85d50d6c - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2911f95c8a5f2b54fabfec4f85d50d6c' -> (Import Result ID: '63ec1bc75deaa7ee1fae6074f822a680') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98d23f2611fcae04077da370ce6b7c02 DependenciesID=96ea4253f901935bc3c17c8d0c3a6c01 StaticDependenciesID=0f0c22f16faff44bc0165bfd46c09f14 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:36:20.9468237Z
+  Time since last request: 95.4022538 seconds.
+  importAddress: GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/room game (20261018023537).png - Importer: PreviewImporter
+Importing 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/room game (20261018023537).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e' -> (Import Result ID: 'a4ec3b3d64ce2946d22d9ad8f809ca1b') in 0.091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=93effb91f3218630cddc0270819804f1 DependenciesID=5c67170258165155e5278004516c8556 StaticDependenciesID=c2706e68a0c2046a02894dd1cc8c70c7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:36:21.7208696Z
+  Time since last request: 0.6401171 seconds.
+  importAddress: GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/room game (20261018023537).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/room game (20261018023537).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e' -> (Import Result ID: '39785f34a6109e7485679f8e7e3bf5b3') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6bd358b29de000c02edb96d93966ac6e DependenciesID=a7c6d60b4fab438ce1cbf4d582db6cef StaticDependenciesID=fb5a63a562c1b0a01e58880ca8ca0fc6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:36:33.3896306Z
+  Time since last request: 11.6086485 seconds.
+  importAddress: GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter
+Importing 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e' -> (Import Result ID: '9e232abcc71c2b63b96e8f236e6bc315') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=93effb91f3218630cddc0270819804f1 DependenciesID=1ef8a01558de2aae2b8531bcf165cc43 StaticDependenciesID=55c039b75a1270cdf4596084a2c8cf4b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:36:34.3260519Z
+  Time since last request: 0.8867918 seconds.
+  importAddress: GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c2cf6dbb7321c0b439fb6b5723f1100e' -> (Import Result ID: '7590369ae91d4dd819d8099a0ce6a598') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f80d99ffad97480b9eeb1ce5044a98e DependenciesID=95a90d028c3d37160466c5ae778f77a9 StaticDependenciesID=1b02ed512e77345dad028bb2300fb0f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.55 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8619.
+Memory consumption went from 366.6 MB to 363.5 MB.
+Total: 29.086300 ms (FindLiveObjects: 1.762900 ms CreateObjectMapping: 0.573500 ms MarkObjects: 24.847400 ms  DeleteObjects: 0.924100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:41:25.9947881Z
+  Time since last request: 291.6268824 seconds.
+  importAddress: GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/room game (20261018024052).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/room game (20261018024052).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9208425f7668d7d4e9e36d771e135fe1' -> (Import Result ID: '1ecff12471208ecaef9a3e9151c51742') in 0.095 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a592df76547cdafa313568eb924ee015 DependenciesID=0deb2fd26f671da2e3d4c9d1e74c230a StaticDependenciesID=d54a955669d2232a2f74d1a4ff70840f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:41:34.0520507Z
+  Time since last request: 7.9287752 seconds.
+  importAddress: GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter
+Importing 'GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9208425f7668d7d4e9e36d771e135fe1' -> (Import Result ID: 'eecea62695ad346beed2d56e6e0269d0') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee81a24739412bccf9a3886c1f96b7a9 DependenciesID=f9003f5956eae35c3046255887ef910c StaticDependenciesID=7ccfd8ccaddcac063d677c216008a3ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:41:34.9839842Z
+  Time since last request: 0.8786506 seconds.
+  importAddress: GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9208425f7668d7d4e9e36d771e135fe1 - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9208425f7668d7d4e9e36d771e135fe1' -> (Import Result ID: '466d8979d0cc3d2554aabaf1cbc0c5e7') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aaa290fccd8e0bab161ad7d76710e977 DependenciesID=992deaa720d8bf18bd5dbebe62662873 StaticDependenciesID=2af8c112ea22f0717a9888aefa8153d3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.42 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8619.
+Memory consumption went from 366.6 MB to 363.5 MB.
+Total: 24.896200 ms (FindLiveObjects: 1.613000 ms CreateObjectMapping: 0.349000 ms MarkObjects: 20.787800 ms  DeleteObjects: 1.255500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:43:04.6838967Z
+  Time since last request: 89.6438565 seconds.
+  importAddress: GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/room game (20261017092736).png - Importer: PreviewImporter
+Importing 'GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/room game (20261017092736).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40359b6ceb234b0428bd00036434505d' -> (Import Result ID: '4fcad27aa49dcf60be1412898d51df95') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=832367827372e15e9ac42443aa129294 DependenciesID=9b32098fb2735b2a0b71d01ac9449270 StaticDependenciesID=e8979c556f5db7241ed7f556291bbd07 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:43:05.1913064Z
+  Time since last request: 0.4560913 seconds.
+  importAddress: GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/room game (20261017092736).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/room game (20261017092736).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40359b6ceb234b0428bd00036434505d' -> (Import Result ID: 'a9b1c459000760afbc06ecbd56c65d84') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77c5e1a7be140e0097b564a95fbac54e DependenciesID=50977885f934cbb4d9b87bc07048d0bc StaticDependenciesID=73894946148494cce3bbf1f007af1cd2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:43:09.4113731Z
+  Time since last request: 4.1619554 seconds.
+  importAddress: GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/foto.png - Importer: PreviewImporter
+Importing 'GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/foto.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40359b6ceb234b0428bd00036434505d' -> (Import Result ID: '2689db1444235e62f6172e1cb1b1da86') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=832367827372e15e9ac42443aa129294 DependenciesID=5e0c1b27f6ed0b3204e6946e98430eb1 StaticDependenciesID=97d89c841ba05faca70b22bf71968178 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:43:10.3429284Z
+  Time since last request: 0.8687758 seconds.
+  importAddress: GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/foto.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40359b6ceb234b0428bd00036434505d - Path: Assets/sprites/screens/kitchen/foto.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40359b6ceb234b0428bd00036434505d' -> (Import Result ID: '03c9b026164c5c311991d4a8122a595f') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2467c51d991fc7a5d7dda4bcce63c9b9 DependenciesID=b990df432c62a56f4e2e52e724941d39 StaticDependenciesID=83675dbee1ec55802dbc680236845661 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.39 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8619.
+Memory consumption went from 366.6 MB to 363.5 MB.
+Total: 23.474600 ms (FindLiveObjects: 1.262900 ms CreateObjectMapping: 0.571600 ms MarkObjects: 19.536700 ms  DeleteObjects: 1.159400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:45:02.3382991Z
+  Time since last request: 111.9439308 seconds.
+  importAddress: GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/room game (20261018024431).png - Importer: PreviewImporter
+Importing 'GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/room game (20261018024431).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 492be562def814d4abf0081f901b438b' -> (Import Result ID: 'f0232397a6718f2149b3079e0848b7a3') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=45d5ceebaa7446ec14293f505e730344 DependenciesID=e96c607e1098539a068fabd76920f8de StaticDependenciesID=64ffaea8d9ed51c2edef37bc508a5cdf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:45:02.8428277Z
+  Time since last request: 0.3994759 seconds.
+  importAddress: GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/room game (20261018024431).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/room game (20261018024431).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 492be562def814d4abf0081f901b438b' -> (Import Result ID: 'e367da4d1133f674b5fb913ebbf23e49') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a7fdd29abcce6dd6b86a500e8e7f1f05 DependenciesID=332ef3a065cd685c9812ebdf74d59cc8 StaticDependenciesID=5b5a0651f7d98901ed7c12f4477436d5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:45:12.8640182Z
+  Time since last request: 9.9734037 seconds.
+  importAddress: GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter
+Importing 'GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 492be562def814d4abf0081f901b438b' -> (Import Result ID: 'cf60ca8f4825f94d92518a31417151c3') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=45d5ceebaa7446ec14293f505e730344 DependenciesID=28f3eff2148ce4162775f80ea8056a5b StaticDependenciesID=146f0d721003db8a3b1ca170fa4b01e8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:45:13.8061885Z
+  Time since last request: 0.8855751 seconds.
+  importAddress: GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 492be562def814d4abf0081f901b438b - Path: Assets/sprites/screens/kitchen/fondo.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 492be562def814d4abf0081f901b438b' -> (Import Result ID: '1df62a0b104e554b88528af238ad290e') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7c651d2d9f76d1b57b0e3ed1ec44731 DependenciesID=5504d2eb9a5dba87588decec8f60c6cc StaticDependenciesID=ce5ba1866d9e8203ba13cbb8601f2f6e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.45 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8619.
+Memory consumption went from 366.6 MB to 363.5 MB.
+Total: 12.876800 ms (FindLiveObjects: 1.143700 ms CreateObjectMapping: 0.234600 ms MarkObjects: 10.441200 ms  DeleteObjects: 0.501300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:46:19.8580334Z
+  Time since last request: 66.0083322 seconds.
+  importAddress: GUID: 205995cadc6b1e948871447e2845ccf7 - Path: Assets/Animation/kitchen - Importer: PreviewImporter
+Importing 'GUID: 205995cadc6b1e948871447e2845ccf7 - Path: Assets/Animation/kitchen - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 205995cadc6b1e948871447e2845ccf7' -> (Import Result ID: '7f48b7178063f17a92e957b0e109efe4') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d19fb206077ef2776cbdf5979d0401e6 DependenciesID=abfdc3ac4a1f7c49dcb342d64d7ea93a StaticDependenciesID=7899cb59bcaf878470c3e7d0fb4bbd89 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:46:20.4957628Z
+  Time since last request: 0.6181367 seconds.
+  importAddress: GUID: 205995cadc6b1e948871447e2845ccf7 - Path: Assets/Animation/kitchen - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 205995cadc6b1e948871447e2845ccf7 - Path: Assets/Animation/kitchen - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 205995cadc6b1e948871447e2845ccf7' -> (Import Result ID: '4f0687cd760fef8b72e159e9f5e8ea7c') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57efa695ad28f01f88a8ce252541e066 DependenciesID=82a2305f656036164ba76c3f001bddbb StaticDependenciesID=2acf51f8a9c7569010074ce3e9df479e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:46:30.4491867Z
+  Time since last request: 9.9108689 seconds.
+  importAddress: GUID: 84e3b81d9222d6f46af541ac1c492a52 - Path: Assets/Animation/kitchen/fuego.controller - Importer: PreviewImporter
+Importing 'GUID: 84e3b81d9222d6f46af541ac1c492a52 - Path: Assets/Animation/kitchen/fuego.controller - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 84e3b81d9222d6f46af541ac1c492a52' -> (Import Result ID: '7df1e219f6059d7595cd43a42b59be39') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03f7527b7fc30b519a59f8d5ed256343 DependenciesID=956c0e7981eb4b0ae3c2b177d03e734d StaticDependenciesID=7f3698cf292fa12cfb05ee06e812c33d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:46:31.3683046Z
+  Time since last request: 0.8921941 seconds.
+  importAddress: GUID: 84e3b81d9222d6f46af541ac1c492a52 - Path: Assets/Animation/kitchen/fuego.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 84e3b81d9222d6f46af541ac1c492a52 - Path: Assets/Animation/kitchen/fuego.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 84e3b81d9222d6f46af541ac1c492a52' -> (Import Result ID: '611a9b71b14fb4dfbd6871eb36aae8da') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4a4d95df3c8f6793ec025c53ebe8de51 DependenciesID=cdf92bd193c554d69eb4025de3eee9ea StaticDependenciesID=ff38a27c029df732fdd2e75003e99c49 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:47:42.3424874Z
+  Time since last request: 70.93594779999999 seconds.
+  importAddress: GUID: 19919200f23cb8d4e9cf7e4735588b2b - Path: Assets/Animation/kitchen/fuegoon.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 19919200f23cb8d4e9cf7e4735588b2b - Path: Assets/Animation/kitchen/fuegoon.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 19919200f23cb8d4e9cf7e4735588b2b' -> (Import Result ID: '209b3cb8e797816eb1ca68b909a0b5d4') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a246e645c775003bdb24cc2f6457308 DependenciesID=13d218010fb4fb31dcd49a132cf9b64e StaticDependenciesID=b4eaa585dcfec18c35c2b4e89b8bf766 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:48:52.2346842Z
+  Time since last request: 69.8384744 seconds.
+  importAddress: GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: PreviewImporter
+Importing 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be' -> (Import Result ID: 'a9bd2407980c70af234b56765d2fdfc1') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c04760e0f26d5df98c6bb8ee5903944 DependenciesID=20195426410c29a7831a243a5e7f0bc7 StaticDependenciesID=c15a54b9de86ce2e2633f184c5037470 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:48:53.1862549Z
+  Time since last request: 0.9081221 seconds.
+  importAddress: GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be' -> (Import Result ID: '49d12f1945d5258196113d67176313de') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b9e26f3411582eb25e25757cbc40bd6 DependenciesID=44a549c3e2ff974d398f083a545979cb StaticDependenciesID=83b6f6786c502153b5d89110387c3365 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:05.9078803Z
+  Time since last request: 12.6749815 seconds.
+  importAddress: GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: PreviewImporter
+Importing 'GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ec36e981c3b6b8143926d12bffb0864a' -> (Import Result ID: 'def0d92c70b0507bb83b5e71c5be9774') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f669b4a8bb90ca034f899ed2c301bf4a DependenciesID=abc41a56f6c7228dea9942ae1dc26e76 StaticDependenciesID=2e6afb5cb81ebb81165d765c4f08b4e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:06.8666072Z
+  Time since last request: 0.897739 seconds.
+  importAddress: GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec36e981c3b6b8143926d12bffb0864a' -> (Import Result ID: '2c871fa34150680498d0f7e14ace0f76') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=266388e577482fe007e80a22aa13aad3 DependenciesID=6b95c3a5749ce0ee17718753c48396cb StaticDependenciesID=ce0e786f289006ca977711688872cee1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:20.3387876Z
+  Time since last request: 13.4224338 seconds.
+  importAddress: GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: PreviewImporter
+Importing 'GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f9676b831df7c5d498ca73c6876a0ec5' -> (Import Result ID: 'e78a132ca88028c6163ac557e30cafe3') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ef897bcd06942354ecef6bcba25a40e DependenciesID=3e22223b2ccf31ec1cd8f709f0518d06 StaticDependenciesID=03666694a0ba63cd18fae401c899ce79 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:20.9293692Z
+  Time since last request: 0.503255 seconds.
+  importAddress: GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f9676b831df7c5d498ca73c6876a0ec5' -> (Import Result ID: 'aba614dfb67da63061addf45ad32122f') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0012422e1f3c772dde2a9073caef87e DependenciesID=96343927f73987a803845203165063e5 StaticDependenciesID=7687cebb341ae1dda5c76f336e6246fa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.7693846Z
+  Time since last request: 14.794355 seconds.
+  importAddress: GUID: 48e93eef0688c4a259cb0eddcd8661f7 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/Square.png - Importer: PreviewImporter
+Importing 'GUID: 48e93eef0688c4a259cb0eddcd8661f7 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/Square.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 48e93eef0688c4a259cb0eddcd8661f7' -> (Import Result ID: '5deff1ea249ea57183067e575e2b2df3') in 0.078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa2efad45cb0a828eb71c611d8cd0b86 DependenciesID=701b21530ae90f1f2b89b0fd7edae77c StaticDependenciesID=404f592e30912e54b2e5130e3e74219e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.8777101Z
+  Time since last request: 0.001557 seconds.
+  importAddress: GUID: ee5df01235032491c8b180741ea820fe - Path: Packages/com.unity.2d.spriteshape/Editor/Handles/ss_rightrange.png - Importer: PreviewImporter
+Importing 'GUID: ee5df01235032491c8b180741ea820fe - Path: Packages/com.unity.2d.spriteshape/Editor/Handles/ss_rightrange.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ee5df01235032491c8b180741ea820fe' -> (Import Result ID: '5bf561b74455d3fc70c547cb93999a17') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b4030aea22f82489a6957e66cebb4ec DependenciesID=a5297f2a1a42711fbbe2b220ed4cefcb StaticDependenciesID=6068775eec9b589b0205177a2d4480ef 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.9347274Z
+  Time since last request: 0.0007263 seconds.
+  importAddress: GUID: fe95aee6edcd44a18bb5f5ff8269e300 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentBroken.png - Importer: PreviewImporter
+Importing 'GUID: fe95aee6edcd44a18bb5f5ff8269e300 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentBroken.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fe95aee6edcd44a18bb5f5ff8269e300' -> (Import Result ID: '4311fba5c61a2ffa6e00fd55bdce73ad') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0436f5a06edf754e10546cc4f7111df DependenciesID=eba291b9a3755e371d13afe811c6014b StaticDependenciesID=ce2f679acbcd9872332315af007060c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:35.9705044Z
+  Time since last request: 0.0011246 seconds.
+  importAddress: GUID: f180c07cee9924980a0af50a95afe6b2 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentContinuous.png - Importer: PreviewImporter
+Importing 'GUID: f180c07cee9924980a0af50a95afe6b2 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentContinuous.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f180c07cee9924980a0af50a95afe6b2' -> (Import Result ID: 'bcbd25c6b02a13db57b1e74b409c81fb') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2155516497697b2b7aa603b6d8ce46e8 DependenciesID=4d29a16af4f16f7714483f40e7b5cc3a StaticDependenciesID=0cb9b67302aefa12a289b8d57761b408 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:36.6987951Z
+  Time since last request: 0.6927666 seconds.
+  importAddress: GUID: 25c4e987877a046bd994284ffeabc78b - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentContinuousPro.png - Importer: PreviewImporter
+Importing 'GUID: 25c4e987877a046bd994284ffeabc78b - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentContinuousPro.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 25c4e987877a046bd994284ffeabc78b' -> (Import Result ID: 'fdf4166bd81bf6f63c8fbb57c653191a') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1087266fa35240ea382c0a69962e8501 DependenciesID=f835136f151bc2a6c59f256c009099cd StaticDependenciesID=4c01970791656fc6858dc24db9a9d29f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:36.7520495Z
+  Time since last request: 0.0035332 seconds.
+  importAddress: GUID: 5315c047999aa4d869298f6988dfeb30 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentLinearPro.png - Importer: PreviewImporter
+Importing 'GUID: 5315c047999aa4d869298f6988dfeb30 - Path: Packages/com.unity.2d.common/Path/Editor/Handles/TangentLinearPro.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5315c047999aa4d869298f6988dfeb30' -> (Import Result ID: '63079ea6cd5aefa6cefa9f58010581f6') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=424254516ec534b1840b91330107a4cc DependenciesID=bad57b4aed9cf029046fcfc84c55086b StaticDependenciesID=cc2651d9e09b6648f033352340771545 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.3618559Z
+  Time since last request: 0.5772055 seconds.
+  importAddress: GUID: abbc28ff73b72b1438f893d41ca52fb0 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.ActiveTargetLayers.png - Importer: PreviewImporter
+Importing 'GUID: abbc28ff73b72b1438f893d41ca52fb0 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.ActiveTargetLayers.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: abbc28ff73b72b1438f893d41ca52fb0' -> (Import Result ID: 'f8eba67c4ec8fd7bc2c26ee13d00c47a') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b81db5816728200b932fc62948355af5 DependenciesID=738a9821c927f73c780cc076869330ad StaticDependenciesID=3a5568ec2ea3a19944d26d303858dede 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.4434066Z
+  Time since last request: 0.0346153 seconds.
+  importAddress: GUID: f708c0da8a2b5fc4381f7f8d4a322a0a - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.ActiveTargetLayers@2x.png - Importer: PreviewImporter
+Importing 'GUID: f708c0da8a2b5fc4381f7f8d4a322a0a - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.ActiveTargetLayers@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f708c0da8a2b5fc4381f7f8d4a322a0a' -> (Import Result ID: 'a1f8117e66e9bf7d5e48fe9941444861') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cca0165b864c55ce63e6f85dc8e5f0ba DependenciesID=5048b155bb6bca20c1fb408531f78ac1 StaticDependenciesID=4878d0afc50958b64313f4f1e9f9fe89 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.4878019Z
+  Time since last request: 0.0018577 seconds.
+  importAddress: GUID: d5e72ab52355f594fb3b3ba0deba9b4a - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushPicks.png - Importer: PreviewImporter
+Importing 'GUID: d5e72ab52355f594fb3b3ba0deba9b4a - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushPicks.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d5e72ab52355f594fb3b3ba0deba9b4a' -> (Import Result ID: 'f989a3dfeb0c4e09d439fe4270eb89f5') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cfc55ed461f2a949394caa89cf2e3242 DependenciesID=f8cb8fc57434c31a9ba407122a39e728 StaticDependenciesID=0cd86e88fafbfd5efcfad2e9fa6e416a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:37.9435829Z
+  Time since last request: 0.4226774 seconds.
+  importAddress: GUID: 45612d93bb71d8f48bb1dba4b0f5caac - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushPicks@4x.png - Importer: PreviewImporter
+Importing 'GUID: 45612d93bb71d8f48bb1dba4b0f5caac - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushPicks@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 45612d93bb71d8f48bb1dba4b0f5caac' -> (Import Result ID: 'f273b61e1ff20dae44dcfdac1382f67c') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77c157cb990c4750950ad3ae528ffe82 DependenciesID=86d0fe82dfd3fe16f61a489a8b84707d StaticDependenciesID=9af060326b5708dbd9e7bf88cd3a1b30 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.2047845Z
+  Time since last request: 0.2131889 seconds.
+  importAddress: GUID: 47500a6fba22d6849a3f9335aa198ba5 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushSettings@2x.png - Importer: PreviewImporter
+Importing 'GUID: 47500a6fba22d6849a3f9335aa198ba5 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.BrushSettings@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 47500a6fba22d6849a3f9335aa198ba5' -> (Import Result ID: '4e1dfb17d24c5e66b536fa46a3e5f92c') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2abdcc714ed5a739fedb531aa28c6bd4 DependenciesID=9834716b86c2c931476a752741e2d6a5 StaticDependenciesID=e145838462928490f672a657fede31b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.3098815Z
+  Time since last request: 0.0683754 seconds.
+  importAddress: GUID: 7c2b4a813c92040a1a863d4ea635121d - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.CustomBrush@2x.png - Importer: PreviewImporter
+Importing 'GUID: 7c2b4a813c92040a1a863d4ea635121d - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.CustomBrush@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7c2b4a813c92040a1a863d4ea635121d' -> (Import Result ID: '6834bc94b0c7123424f992ae31bf9abf') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d612e10abbf2b6699cf837ca962e3dea DependenciesID=64813fb038580d835b1d29f996e0b439 StaticDependenciesID=8d393ebfcdf767a4b5a37a3fbeb9c3b6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.3542877Z
+  Time since last request: 0.0019117 seconds.
+  importAddress: GUID: 9182e08d6d8be424a98050562de5b053 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.DefaultBrush@2x.png - Importer: PreviewImporter
+Importing 'GUID: 9182e08d6d8be424a98050562de5b053 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.DefaultBrush@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9182e08d6d8be424a98050562de5b053' -> (Import Result ID: '59de2f594cbc95b06878e81aa0260be5') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4edde99d321a879c763aef9436eb12bb DependenciesID=e043f111c9da2be7b8f633d3f8fd4ca0 StaticDependenciesID=fe3d2a78eae3ea0992ef2de607a44e14 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.7077617Z
+  Time since last request: 0.2998361 seconds.
+  importAddress: GUID: 6ccf4234805f2d049a6869c33213ff65 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.DefaultBrush@4x.png - Importer: PreviewImporter
+Importing 'GUID: 6ccf4234805f2d049a6869c33213ff65 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.DefaultBrush@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6ccf4234805f2d049a6869c33213ff65' -> (Import Result ID: '072fd690890451ca225f4d1865bd8afe') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4556a2a334b70daa4ee74a300981831 DependenciesID=d5ceee5baef3065a4825e4debb40d105 StaticDependenciesID=39d8fc657c6f46acc87a6ce9052b3648 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.7604424Z
+  Time since last request: 0.0030489 seconds.
+  importAddress: GUID: 72a3c6132d5e2ae48a1df56cfebbc7c2 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.EditPalette@4x.png - Importer: PreviewImporter
+Importing 'GUID: 72a3c6132d5e2ae48a1df56cfebbc7c2 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.EditPalette@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 72a3c6132d5e2ae48a1df56cfebbc7c2' -> (Import Result ID: '76baeffffd8f5db22e643d5b211a65d9') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95a517a8be0390b57999447e36346b60 DependenciesID=ceb5e30dd5519f8aa0034a06876f2f36 StaticDependenciesID=e633b2b96a655d4a1ef8d3b5359287f1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.8140157Z
+  Time since last request: 0.0068533 seconds.
+  importAddress: GUID: 0838dba95105e7148a96012c2778a2d5 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusGrid.png - Importer: PreviewImporter
+Importing 'GUID: 0838dba95105e7148a96012c2778a2d5 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusGrid.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0838dba95105e7148a96012c2778a2d5' -> (Import Result ID: 'f68eee877bc0ddc194ebc7390cb52219') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d52659ab71d4c53a633802e89eea35c2 DependenciesID=a32a1f122fda07817b983bf3bd45e418 StaticDependenciesID=216260202d28d0719fe70dcc765cc34d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.8683977Z
+  Time since last request: 0.0012452 seconds.
+  importAddress: GUID: 070c631c5a8d05e41baf0a64b742067d - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusNone@4x.png - Importer: PreviewImporter
+Importing 'GUID: 070c631c5a8d05e41baf0a64b742067d - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusNone@4x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 070c631c5a8d05e41baf0a64b742067d' -> (Import Result ID: '961c18f5da0074fb4e8a95c87cd5a6fe') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a560fb9fbec75094a4708e2eb9494a0 DependenciesID=db0dd03385b1597c9fae3539a26ce478 StaticDependenciesID=20f7b1e51f6643e5b30314e2c7c8f870 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:49:38.9169291Z
+  Time since last request: 0.0013762 seconds.
+  importAddress: GUID: 592cc37b962a5604599e514ecc35f4b2 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusNone.png - Importer: PreviewImporter
+Importing 'GUID: 592cc37b962a5604599e514ecc35f4b2 - Path: Packages/com.unity.2d.tilemap/Editor/Icons/Tilemap.FocusNone.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 592cc37b962a5604599e514ecc35f4b2' -> (Import Result ID: '5c2e4d4e55538434c00b88ed93258f27') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2da433c40070d9fc8db61680e382b27 DependenciesID=742e2284aceac692a86c5b7beebec2a6 StaticDependenciesID=bb3ba1293e736787240e5407a7b5108c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:07.1541819Z
+  Time since last request: 88.1406652 seconds.
+  importAddress: GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: PreviewImporter
+Importing 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be' -> (Import Result ID: 'a60f3e8b20e7f119cf1d4d092a923cf7') in 0.086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff5098b082c9b9ee2c26ff291e8f62a5 DependenciesID=ce563c5e153b454c60a4bc5c9e0ab249 StaticDependenciesID=53ff9c5e4081eb26f1efb9e6b48ad810 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:07.2839944Z
+  Time since last request: 0.003407 seconds.
+  importAddress: GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: PreviewImporter
+Importing 'GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ec36e981c3b6b8143926d12bffb0864a' -> (Import Result ID: '9b95da8c41aa6af6799bfa883e2bb349') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83aab521b505e12e6a0d134748f3f1a0 DependenciesID=5f605068292f48c4afedd963cd3bba29 StaticDependenciesID=f7cef3f11726d9cbbf7c27772d5a8bba 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:07.349577Z
+  Time since last request: 0.003525 seconds.
+  importAddress: GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: PreviewImporter
+Importing 'GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f9676b831df7c5d498ca73c6876a0ec5' -> (Import Result ID: 'bce371828f7625908278381d36125429') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=972026171cf76e1ac4531cb59f678502 DependenciesID=1635e8c8af9d01954e2dda7006d623e6 StaticDependenciesID=d4b23b01aa85cbacb1160e095d417394 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:08.137267Z
+  Time since last request: 0.7296427 seconds.
+  importAddress: GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec36e981c3b6b8143926d12bffb0864a - Path: Assets/sprites/screens/kitchen/fuego2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec36e981c3b6b8143926d12bffb0864a' -> (Import Result ID: '3edc283b5b20c258fcbfa232db20b224') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=039c28d29f575753897cac0902d8a31c DependenciesID=6a2e888ba924926e78a660dd411d016c StaticDependenciesID=11117077f1fa10190652fc81e52a6880 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:08.189191Z
+  Time since last request: 0.0009026 seconds.
+  importAddress: GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f9676b831df7c5d498ca73c6876a0ec5 - Path: Assets/sprites/screens/kitchen/fuego3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f9676b831df7c5d498ca73c6876a0ec5' -> (Import Result ID: 'c5d42ae26fa5bd819365b0aa330c983f') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4a3cac92239743f3ed97c1229474e43 DependenciesID=d62e45e1e49b78d77ffcd5c6199b609b StaticDependenciesID=9f8f466952993015562dce3b12bc383f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:08.2238541Z
+  Time since last request: 0.0028199 seconds.
+  importAddress: GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be - Path: Assets/sprites/screens/kitchen/fuego1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1427094e38ad8bc4e8d2d8c3f1cd03be' -> (Import Result ID: 'a11f71aebecada322213ada65a225d5d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37f64ee0cb826f6cd6296c8d5b77a346 DependenciesID=f6d8a1e61b2d84c1e2415a2b3749ba54 StaticDependenciesID=bd8eb70ce0fe6990b5fbc966c149ea83 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:30.0249929Z
+  Time since last request: 21.768403 seconds.
+  importAddress: GUID: cbd3e1cc4ae141c42a30e33b4d666a61 - Path: Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree9_URP.shadergraph - Importer: PreviewImporter
+Importing 'GUID: cbd3e1cc4ae141c42a30e33b4d666a61 - Path: Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree9_URP.shadergraph - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cbd3e1cc4ae141c42a30e33b4d666a61' -> (Import Result ID: '9d60645d9305e9ddb8889f2d97e2dc32') in 3.788 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59cbdda9bcdf2660f5e702f4fb330128 DependenciesID=1f7e3d7228d980632d87e4565fe981e7 StaticDependenciesID=2fb4e57edb9e25d0b9fd4fe8f6131129 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T12:51:33.8534898Z
+  Time since last request: 0.0000309 seconds.
+  importAddress: GUID: b28fa67a0ff82c5478f27368dc627683 - Path: Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/Mesh/SamplesFixture.fbx - Importer: PreviewImporter
+Importing 'GUID: b28fa67a0ff82c5478f27368dc627683 - Path: Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/Mesh/SamplesFixture.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b28fa67a0ff82c5478f27368dc627683' -> (Import Result ID: '3e632f28133d989ff9052506a7c554cd') in 0.521 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e3677cc899c38c4c420456fe9458720 DependenciesID=c3c3312d57a07cbca0b07f2a00f7173f StaticDependenciesID=1e5ab7c4d2fd20c442e2695e656ef0ed 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.41 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.229 seconds
+Domain Reload Profiling: 2817ms
+	BeginReloadAssembly (444ms)
+		DisableScriptedObjects (45ms)
+		CreateAndSetChildDomain (100ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (1011ms)
+		LoadAssemblies (577ms)
+		TypeCache.Refresh (19ms)
+		AnalyzeDomain (331ms)
+			BuildScriptInfoCaches (318ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1230ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (177ms)
+			ProcessInitializeOnLoadAttributes (479ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+Refreshing native plugins compatible for Editor in 3.20 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7598 unused Assets / (6.8 MB). Loaded Objects now: 8702.
+Memory consumption went from 378.8 MB to 372.0 MB.
+Total: 11.898400 ms (FindLiveObjects: 1.013000 ms CreateObjectMapping: 0.402600 ms MarkObjects: 7.922500 ms  DeleteObjects: 2.069000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 8.16 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8702.
+Memory consumption went from 376.6 MB to 373.5 MB.
+Total: 25.092900 ms (FindLiveObjects: 1.258700 ms CreateObjectMapping: 0.654900 ms MarkObjects: 21.165200 ms  DeleteObjects: 1.097900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T13:02:16.7470862Z
+  Time since last request: 642.33822540000006 seconds.
+  importAddress: GUID: 46cd4aef553782d4bab371a19f2cd620 - Path: Assets/sprites/screens/study/room game (20261018022221).png - Importer: PreviewImporter
+Importing 'GUID: 46cd4aef553782d4bab371a19f2cd620 - Path: Assets/sprites/screens/study/room game (20261018022221).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 46cd4aef553782d4bab371a19f2cd620' -> (Import Result ID: 'b9b35d1cec73168c2d01bafa5309d674') in 0.323 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97fc218a556f034ee9e178a6fcae32a6 DependenciesID=3d837e42ab950035dbd72413cb817b84 StaticDependenciesID=3b8aa417cb546bd8b6b093c4b59046b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T13:02:17.1189831Z
+  Time since last request: 0.0071422 seconds.
+  importAddress: GUID: 2c3f670f2739a3444a0cedcfc491c6a1 - Path: Assets/sprites/screens/study/room game (20261018022051).png - Importer: PreviewImporter
+Importing 'GUID: 2c3f670f2739a3444a0cedcfc491c6a1 - Path: Assets/sprites/screens/study/room game (20261018022051).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2c3f670f2739a3444a0cedcfc491c6a1' -> (Import Result ID: '0bb388c4fb262a9874d8e60461febe08') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ad260f83b34bf06cc0b9f39a40e13f2 DependenciesID=6265a50d956c7cfeeaa1437b199bbfed StaticDependenciesID=4b230a37a8be10ab01d1865b399022bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T13:02:17.2065454Z
+  Time since last request: 0.0066185 seconds.
+  importAddress: GUID: 34c08e38480981d449c2e731fad1622d - Path: Assets/sprites/screens/study/room game (20261018022232).png - Importer: PreviewImporter
+Importing 'GUID: 34c08e38480981d449c2e731fad1622d - Path: Assets/sprites/screens/study/room game (20261018022232).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 34c08e38480981d449c2e731fad1622d' -> (Import Result ID: 'a406ac4308d95a02d86fcacf7a687122') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8e358434b94bfba0c510c6a70491860 DependenciesID=dddd3fae42145cd72dbc4a7e8f9d9d20 StaticDependenciesID=3c7652efdd7a9f44a39a8c88daab986f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.09 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.2 MB). Loaded Objects now: 8707.
+Memory consumption went from 373.8 MB to 370.6 MB.
+Total: 21.791100 ms (FindLiveObjects: 1.315300 ms CreateObjectMapping: 0.518100 ms MarkObjects: 18.376800 ms  DeleteObjects: 0.779900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T13:08:35.4825923Z
+  Time since last request: 378.20356190000001 seconds.
+  importAddress: GUID: e03132d4bcbfc7240b8c29e9169392aa - Path: Assets/Scripts/projecte1/kitchen/fuego.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e03132d4bcbfc7240b8c29e9169392aa - Path: Assets/Scripts/projecte1/kitchen/fuego.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e03132d4bcbfc7240b8c29e9169392aa' -> (Import Result ID: '188f3fba821734dca3dd195cc8f28b3a') in 0.180 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa677744d4ec856120ecc187ed361b2c DependenciesID=097108bb0d3aeb0557984ed75e117c90 StaticDependenciesID=77d9ce74c60330be5852660f52e526fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-18T13:08:35.6876775Z
+  Time since last request: 0.0009225 seconds.
+  importAddress: GUID: e2c3526a998cdee40856ed0748e6a42f - Path: Assets/sprites/screens/study/room game (20261018030804).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e2c3526a998cdee40856ed0748e6a42f - Path: Assets/sprites/screens/study/room game (20261018030804).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e2c3526a998cdee40856ed0748e6a42f' -> (Import Result ID: '7eb26c932f6face2820d610109940f8a') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9437ec17453e6d34eb526543e02a6ca2 DependenciesID=1aba9f52b4304e50b2d7da60008838ad StaticDependenciesID=a0a2fdb78fff58989e52b06cdc15cd0c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
